@@ -1,0 +1,18 @@
+/* Wide, readable tables in the skills vault (2026-11-27) */
+.markdown-rendered table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+  width: 100%;
+  table-layout: auto;
+}
+.markdown-rendered th,
+.markdown-rendered td,
+.cm-table-widget th,
+.cm-table-widget td {
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: anywhere;
+  padding: 6px 10px;
+  vertical-align: top;
+  line-height: 1.45;
+}
+.markdown-rendered thead th { position: sticky; top: 0; background: var(--background-primary); }

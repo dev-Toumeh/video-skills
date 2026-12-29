@@ -1,0 +1,427 @@
+{
+	Tools = ordered() {
+		Iraq_gr = GroupOperator {
+			NameSet = true,
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "MultiMerge8",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { -1074.06, 295.419 },
+				Flags = {
+					AllowPan = false,
+					AutoSnap = true,
+					RemoveRouters = true
+				},
+				Size = { 583.37, 239.14, 194.391, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Direct",
+				Scale = 1,
+				Offset = { 1357.77, 92.4446 }
+			},
+			Tools = ordered() {
+				MultiMerge8 = MultiMerge {
+					CtrlWShown = false,
+					Inputs = {
+						MotionBlur = Input { Value = 1, },
+						LayerOrder = Input { Value = ScriptVal { { [0] = 1, 3, 2 } }, },
+						Background = Input {
+							SourceOp = "BrightnessContrast4",
+							Source = "Output",
+						},
+						["Layer1.Foreground"] = Input {
+							SourceOp = "Background7",
+							Source = "Output",
+						},
+						LayerName1 = Input { Value = "Background7 Layer", },
+						["Layer2.Foreground"] = Input {
+							SourceOp = "Shadow2",
+							Source = "Output",
+						},
+						["Layer2.Center"] = Input { Value = { 0.423531807491421, 0.526707674014598 }, },
+						["Layer2.Size"] = Input { Value = 0.463797121225508, },
+						["Layer2.Blend"] = Input {
+							SourceOp = "MultiMerge8MediaIn11LayerLayer2Blend",
+							Source = "Value",
+						},
+						LayerName2 = Input { Value = "MediaIn11 Layer", },
+						["Layer3.Foreground"] = Input {
+							SourceOp = "Shadow3",
+							Source = "Output",
+						},
+						["Layer3.Center"] = Input { Value = { 0.369342744109085, 0.404899599041862 }, },
+						LayerName3 = Input { Value = "Text2_1_1 Layer", }
+					},
+					ViewInfo = OperatorInfo { Pos = { -1202.72, -55.6284 } },
+				},
+				Background7 = Background {
+					CtrlWShown = false,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Polygon4",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 633, },
+						Width = Input { Value = 6000, },
+						Height = Input { Value = 3375, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -1438.11, -9.76942 } },
+				},
+				Polygon4 = PolylineMask {
+					DrawMode = "InsertAndModify",
+					DrawMode2 = "InsertAndModify",
+					CtrlWShown = false,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						BorderWidth = Input { Value = 0.002, },
+						Solid = Input { Value = 0, },
+						WritePosition = Input { Value = 0.012, },
+						MaskWidth = Input { Value = 6000, },
+						MaskHeight = Input { Value = 3375, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Polyline = Input {
+							SourceOp = "Polygon4Polyline",
+							Source = "Value",
+						},
+						Polyline2 = Input {
+							Value = Polyline {
+							},
+							Disabled = true,
+						}
+					},
+					ViewInfo = OperatorInfo { Pos = { -1495.99, -39.4324 } },
+				},
+				BrightnessContrast4 = BrightnessContrast {
+					CtrlWShown = false,
+					Inputs = {
+						Alpha = Input { Value = 1, },
+						Gain = Input { Value = 0.59, },
+						Input = Input {
+							SourceOp = "MediaIn6",
+							Source = "Output",
+						}
+					},
+					ViewInfo = OperatorInfo { Pos = { -1371.82, -53.1515 } },
+				},
+				MediaIn6 = MediaIn {
+					CtrlWShown = false,
+					CustomData = { MEDIA_ID = "1ddd5825-c514-4285-aed8-2ecc351dec21", MediaProps = {
+							MEDIA_FORMAT_TYPE = "PNG",
+							MEDIA_HEIGHT = 2160,
+							MEDIA_ID = "1ddd5825-c514-4285-aed8-2ecc351dec21",
+							MEDIA_IS_SOURCE_RES = true,
+							MEDIA_LAYER_DESC = {
+							},
+							MEDIA_MARK_IN = 0,
+							MEDIA_MARK_OUT = 0,
+							MEDIA_NAME = "Layout 3.png",
+							MEDIA_NUM_FRAMES = 1,
+							MEDIA_NUM_LAYERS = 0,
+							MEDIA_PAR = 1,
+							MEDIA_PATH = "Relink/Layout 3.png",
+							MEDIA_SRC_FRAME_RATE = 24,
+							MEDIA_START_FRAME = 0,
+							MEDIA_WIDTH = 3840
+						}, },
+					Inputs = {
+						GlobalOut = Input { Value = 633, },
+						MediaSource = Input { Value = FuID { "MediaPool" }, },
+						MediaID = Input { Value = "1ddd5825-c514-4285-aed8-2ecc351dec21", },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "", },
+						ClipTimeEnd = Input { Value = 0, },
+						Loop = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						DeepOutputMode = Input {
+							Value = 0,
+							Disabled = true,
+						},
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						}
+					},
+					ViewInfo = OperatorInfo { Pos = { -1489.16, -72.4324 } },
+					Version = 1
+				},
+				MediaIn11 = MediaIn {
+					CtrlWShown = false,
+					CustomData = { MEDIA_ID = "f5840a7a-8d50-4e1f-a0cc-a9af95028595", MediaProps = {
+							MEDIA_FORMAT_TYPE = "PNG",
+							MEDIA_HEIGHT = 1080,
+							MEDIA_ID = "f5840a7a-8d50-4e1f-a0cc-a9af95028595",
+							MEDIA_IS_SOURCE_RES = true,
+							MEDIA_LAYER_DESC = {
+							},
+							MEDIA_MARK_IN = 0,
+							MEDIA_MARK_OUT = 0,
+							MEDIA_NAME = "Untitled design (3).png",
+							MEDIA_NUM_FRAMES = 1,
+							MEDIA_NUM_LAYERS = 0,
+							MEDIA_PAR = 1,
+							MEDIA_PATH = "Relink/Untitled design (3).png",
+							MEDIA_SRC_FRAME_RATE = 24,
+							MEDIA_START_FRAME = 0,
+							MEDIA_WIDTH = 1920
+						}, },
+					Inputs = {
+						GlobalOut = Input { Value = 633, },
+						MediaSource = Input { Value = FuID { "MediaPool" }, },
+						MediaID = Input { Value = "f5840a7a-8d50-4e1f-a0cc-a9af95028595", },
+						AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+						Layer = Input { Value = "", },
+						ClipTimeEnd = Input { Value = 0, },
+						Loop = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						DeepOutputMode = Input {
+							Value = 0,
+							Disabled = true,
+						},
+						LeftAudio = Input {
+							SourceOp = "Left",
+							Source = "Data",
+						},
+						RightAudio = Input {
+							SourceOp = "Right",
+							Source = "Data",
+						}
+					},
+					ViewInfo = OperatorInfo { Pos = { -1061.73, 54.2141 } },
+					Version = 1
+				},
+				Rectangle2_1_1 = RectangleMask {
+					CtrlWShown = false,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						MaskWidth = Input { Value = 6000, },
+						MaskHeight = Input { Value = 3375, },
+						PixelAspect = Input { Value = { 1, 1 }, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						ClippingMode = Input { Value = FuID { "None" }, },
+						Center = Input { Value = { 0.504056085790117, 0.607687541286106 }, },
+						Width = Input { Value = 0.218701923895886, },
+						Height = Input { Value = 0.102213060440751, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -1470.49, 21.5009 } },
+				},
+				Text2_1_1 = TextPlus {
+					CtrlWShown = false,
+					Inputs = {
+						EffectMask = Input {
+							SourceOp = "Rectangle2_1_1",
+							Source = "Mask",
+						},
+						GlobalOut = Input { Value = 633, },
+						Width = Input { Value = 6000, },
+						Height = Input { Value = 3375, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+						Wrap = Input { Value = 1, },
+						Center = Input { Value = { 0.526264971538849, 0.599442703947896 }, },
+						LayoutRotation = Input { Value = 1, },
+						CharacterOffset = Input {
+							SourceOp = "Path9_1",
+							Source = "Position",
+						},
+						TransformRotation = Input { Value = 1, },
+						Softness1 = Input { Value = 1, },
+						StyledText = Input {
+							SourceOp = "CharacterLevelStyling3_1_1",
+							Source = "StyledText",
+						},
+						Font = Input { Value = "Tahoma", },
+						Style = Input { Value = "Bold", },
+						Size = Input { Value = 0.0679, },
+						VerticalJustificationNew = Input { Value = 3, },
+						HorizontalJustificationNew = Input { Value = 3, }
+					},
+					ViewInfo = OperatorInfo { Pos = { -1292.32, 29.479 } },
+					Version = 1
+				},
+				Shadow2 = Shadow {
+					CtrlWShown = false,
+					Inputs = {
+						ShadowOffset = Input { Value = { 0.5, 0.462 }, },
+						Softness = Input { Value = 0.04606, },
+						Input = Input {
+							SourceOp = "MediaIn11",
+							Source = "Output",
+						}
+					},
+					ViewInfo = OperatorInfo { Pos = { -1103.76, 11.6287 } },
+				},
+				Shadow3 = Shadow {
+					CtrlWShown = false,
+					Inputs = {
+						ShadowOffset = Input { Value = { 0.5, 0.495 }, },
+						Softness = Input { Value = 0.01496, },
+						Input = Input {
+							SourceOp = "Text2_1_1",
+							Source = "Output",
+						}
+					},
+					ViewInfo = OperatorInfo { Pos = { -1213.76, -3.52098 } },
+				}
+			},
+		},
+		MultiMerge8MediaIn11LayerLayer2Blend = BezierSpline {
+			SplineColor = { Red = 212, Green = 140, Blue = 233 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[178] = { 0, RH = { 267.666666666667, 0 }, Flags = { Linear = true } },
+				[447] = { 0, LH = { 357.333333333333, 0 }, RH = { 451.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[461] = { 1, LH = { 456.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Polygon4Polyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[452] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+						Closed = true,
+						Points = {
+							{ X = -0.164814799380329, Y = 0.00967873572567535, LX = 0.000243841958072144, LY = -0.00139608266959024, RX = 0.00232490460701544, RY = -0.0133108760470456 },
+							{ Linear = true, X = -0.157840085559282, Y = -0.0302538924154616, LX = -0.00232490460701544, LY = 0.0133108760470456, RX = -0.000554945977640831, RY = -0.00113357882550008 },
+							{ Linear = true, X = -0.159504923492205, Y = -0.0336546288919618, LX = 0.000554945977640831, LY = 0.00113357882550008, RX = 0.0002925427390111, RY = -0.00199143731910619 },
+							{ Linear = true, X = -0.158627295275171, Y = -0.0396289408492804, LX = -0.0002925427390111, LY = 0.00199143731910619, RX = 0.00203492701527874, RY = 0.000162690540244907 },
+							{ Linear = true, X = -0.152522514229335, Y = -0.0391408692285456, LX = -0.00203492701527874, LY = -0.000162690540244907, RX = -0.000474459195234052, RY = -0.00287935363423086 },
+							{ Linear = true, X = -0.153945891815037, Y = -0.0477789301312382, LX = 0.000474459195234052, LY = 0.00287935363423086, RX = 0.0106185949532681, RY = -0.00304724411270267 },
+							{ Linear = true, X = -0.122090106955233, Y = -0.0569206624693462, LX = -0.0106185949532681, LY = 0.00304724411270267, RX = 0.0155274916750799, RY = -0.0140635184108399 },
+							{ Linear = true, X = -0.0755076319299933, Y = -0.0991112177018658, LX = -0.0155274916750799, LY = 0.0140635184108399, RX = 0.0237657044447584, RY = -0.0301348236678473 },
+							{ Linear = true, X = -0.00421051859571808, Y = -0.189515688705408, LX = -0.0237657044447584, LY = 0.0301348236678473, RX = 0.0147557037904552, RY = -0.00222138997882596 },
+							{ Linear = true, X = 0.0400565927756474, Y = -0.196179858641885, LX = -0.0147557037904552, LY = 0.00222138997882596, RX = 0.00154209007590966, RY = 0.000403125603399686 },
+							{ Linear = true, X = 0.0446828630033764, Y = -0.194970481831686, LX = -0.00154209007590966, LY = -0.000403125603399686, RX = 0.00813783077176346, RY = 0.0120420456751501 },
+							{ X = 0.0608483216381605, Y = -0.150488468214299, LX = -0.00317664649119656, LY = -0.0204903090537516, RX = 0.00211704907650401, RY = 0.00064267437103005 },
+							{ X = 0.0766224039550095, Y = -0.146825052514963, LX = -0.00653477383716809, LY = 0.00100158578317936, RX = 0.00185264959733026, RY = -0.00147030278161962 },
+							{ Linear = true, X = 0.0821803527470003, Y = -0.151235960859822, LX = -0.00185264959733026, LY = 0.00147030278161962, RX = 0.000472790016226835, RY = 0.00142801598210592 },
+							{ Linear = true, X = 0.0835987227956808, Y = -0.146951912913504, LX = -0.000472790016226835, LY = -0.00142801598210592, RX = -0.000556698353675518, RY = -0.00795510894465394 },
+							{ X = 0.0982487803239934, Y = -0.135564367550268, LX = -0.00488335250943754, LY = -0.00379584845441202, RX = 0.00100147100178964, RY = 0.00875501127975712 },
+							{ Linear = true, X = 0.101253193329362, Y = -0.109299333710997, LX = -0.00100147100178964, LY = -0.00875501127975712, RX = -0.0050665545557765, RY = 0.00202736226425108 },
+							{ Linear = true, X = 0.0860535296620328, Y = -0.103217246918243, LX = 0.0050665545557765, LY = -0.00202736226425108, RX = -0.00301986578425143, RY = 0.000193388038169188 },
+							{ Linear = true, X = 0.0769939323092785, Y = -0.102637082803736, LX = 0.00301986578425143, LY = -0.000193388038169188, RX = -0.000248811444874282, RY = 0.00648523990514667 },
+							{ Linear = true, X = 0.0762474979746557, Y = -0.0831813630882958, LX = 0.000248811444874282, LY = -0.00648523990514667, RX = 0.00150606969740508, RY = 0.00651791145027556 },
+							{ Linear = true, X = 0.0807657070668709, Y = -0.0636276287374691, LX = -0.00150606969740508, LY = -0.00651791145027556, RX = -0.0029820153682378, RY = 0.00568552300737307 },
+							{ Linear = true, X = 0.0718196609621575, Y = -0.0465710597153499, LX = 0.0029820153682378, LY = -0.00568552300737307, RX = -0.000927975499058727, RY = 0.00260363330233693 },
+							{ Linear = true, X = 0.0690357344649813, Y = -0.0387601598083391, LX = 0.000927975499058727, LY = -0.00260363330233693, RX = -0.00106910110020645, RY = 0.00272581112662203 },
+							{ Linear = true, X = 0.065828431164362, Y = -0.030582726428473, LX = 0.00106910110020645, LY = -0.00272581112662203, RX = -0.00140022936499651, RY = -0.000650094975580218 },
+							{ Linear = true, X = 0.0616277430693725, Y = -0.0325330113552137, LX = 0.00140022936499651, LY = 0.000650094975580218, RX = -0.00121070561214476, RY = 0.0010562827370687 },
+							{ X = 0.0338954597791907, Y = -0.0083378815613453, LX = 0.00749324865458623, LY = 0.00313483136264177, RX = -0.000155092686690376, RY = 0.0024932172342982 },
+							{ Linear = true, X = 0.0334301817191196, Y = -0.000858229858450688, LX = 0.000155092686690376, LY = -0.0024932172342982, RX = 0.000836462070170962, RY = 0.00101401472482526 },
+							{ Linear = true, X = 0.0359395679296325, Y = 0.0021838143160251, LX = -0.000836462070170962, LY = -0.00101401472482526, RX = -0.00199707659926514, RY = 0.00532944442895896 },
+							{ Linear = true, X = 0.0299483381318371, Y = 0.018172147602902, LX = 0.00199707659926514, LY = -0.00532944442895896, RX = -0.000855574924071327, RY = 0.00223056552045583 },
+							{ Linear = true, X = 0.0273816133596231, Y = 0.0248638441642695, LX = 0.000855574924071327, LY = -0.00223056552045583, RX = -0.00125689843455261, RY = -0.0011466474435516 },
+							{ Linear = true, X = 0.0236109180559653, Y = 0.0214239018336146, LX = 0.00125689843455261, LY = 0.0011466474435516, RX = -0.00220839744610405, RY = 0.00545031539143892 },
+							{ Linear = true, X = 0.0169857257176531, Y = 0.0377748480079314, LX = 0.00220839744610405, LY = -0.00545031539143892, RX = -0.000778028580726176, RY = 0.000983956903306697 },
+							{ Linear = true, X = 0.0146516399754746, Y = 0.0407267187178515, LX = 0.000778028580726176, LY = -0.000983956903306697, RX = 0.00124807711736781, RY = 0.00264414601829673 },
+							{ Linear = true, X = 0.018395871327578, Y = 0.0486591567727417, LX = -0.00124807711736781, LY = -0.00264414601829673, RX = -0.000158768235517378, RY = 0.00311717497377532 },
+							{ Linear = true, X = 0.0179195666210259, Y = 0.0580106816940676, LX = 0.000158768235517378, LY = -0.00311717497377532, RX = -0.00106395533184863, RY = 0.00185227029135404 },
+							{ Linear = true, X = 0.01472770062548, Y = 0.0635674925681298, LX = 0.00106395533184863, LY = -0.00185227029135404, RX = 0.000829110972516922, RY = 0.00226193020377955 },
+							{ X = 0.0172150335430308, Y = 0.0703532831794684, LX = 0.0021543746152517, LY = -0.00819703630694361, RX = 0.00189894718248877, RY = -0.000588672470737942 },
+							{ Linear = true, X = 0.0229118750904971, Y = 0.0685872657672546, LX = -0.00189894718248877, LY = 0.000588672470737942, RX = -0.000577734380368197, RY = 0.00273495915925811 },
+							{ Linear = true, X = 0.0211786719493925, Y = 0.0767921432450289, LX = 0.000577734380368197, LY = -0.00273495915925811, RX = 0.00138773249898475, RY = 0.00277155128980248 },
+							{ Linear = true, X = 0.0253418694463468, Y = 0.0851067971144364, LX = -0.00138773249898475, LY = -0.00277155128980248, RX = 0.000835726960405569, RY = 0.00113880627272071 },
+							{ Linear = true, X = 0.0278490503275635, Y = 0.0885232159325985, LX = -0.000835726960405569, LY = -0.00113880627272071, RX = -0.000285926751122565, RY = 0.000868313388047344 },
+							{ Linear = true, X = 0.0269912700741958, Y = 0.0911281560967405, LX = 0.000285926751122565, LY = -0.000868313388047344, RX = 0.000556416197171655, RY = 0.000883995729709245 },
+							{ Linear = true, X = 0.0286605186657107, Y = 0.0937801432858683, LX = -0.000556416197171655, LY = -0.000883995729709245, RX = 0.00196252644029134, RY = 0.000535758322126045 },
+							{ Linear = true, X = 0.0345480979865848, Y = 0.0953874182522464, LX = -0.00196252644029134, LY = -0.000535758322126045, RX = 0.000411615047196889, RY = 0.00163013129347145 },
+							{ Linear = true, X = 0.0357829431281754, Y = 0.100277812132661, LX = -0.000411615047196889, LY = -0.00163013129347145, RX = -0.00198972550161118, RY = 0.00408152895000471 },
+							{ Linear = true, X = 0.0298137666233419, Y = 0.112522398982675, LX = 0.00198972550161118, LY = -0.00408152895000471, RX = 0.000399853290950491, RY = 0.00362679605979829 },
+							{ Linear = true, X = 0.0310133264961934, Y = 0.12340278716207, LX = -0.000399853290950491, LY = -0.00362679605979829, RX = 0.00203492701527871, RY = 0.000162690540244911 },
+							{ Linear = true, X = 0.0371181075420295, Y = 0.123890858782804, LX = -0.00203492701527871, LY = -0.000162690540244911, RX = 0.000759650836591167, RY = 0.00213583179407894 },
+							{ Linear = true, X = 0.039397060051803, Y = 0.130298354165041, LX = -0.000759650836591167, LY = -0.00213583179407894, RX = -0.0015420900759097, RY = -0.000403125603399686 },
+							{ Linear = true, X = 0.0347707898240739, Y = 0.129088977354842, LX = 0.0015420900759097, LY = 0.000403125603399686, RX = -0.000496512488196007, RY = 0.000864392802631878 },
+							{ Linear = true, X = 0.0332812523594859, Y = 0.131682155762738, LX = 0.000496512488196007, LY = -0.000864392802631878, RX = -0.00308344504205401, RY = -0.000931042754694763 },
+							{ Linear = true, X = 0.0240309172333238, Y = 0.128889027498654, LX = 0.00308344504205401, LY = 0.000931042754694763, RX = -0.00247815178238779, RY = 0.0035732147257869 },
+							{ X = 0.0165964618861605, Y = 0.139608671676014, LX = 0.00521135570575108, LY = -0.00277349782801332, RX = -0.0011881734083922, RY = -0.000895757485955606 },
+							{ Linear = true, X = 0.0130319416609839, Y = 0.136921399218147, LX = 0.0011881734083922, LY = 0.000895757485955606, RX = -0.000953704340847702, RY = 0.00697133747867684 },
+							{ Linear = true, X = 0.0101708286384408, Y = 0.157835411654178, LX = 0.000953704340847702, LY = -0.00697133747867684, RX = -0.001261309093145, RY = -0.000397898156179114 },
+							{ Linear = true, X = 0.00638690135900577, Y = 0.156641717185641, LX = 0.001261309093145, LY = 0.000397898156179114, RX = -0.000998905854515268, RY = 0.00272711798842721 },
+							{ Linear = true, X = 0.00339018379545997, Y = 0.164823071150922, LX = 0.000998905854515268, LY = -0.00272711798842721, RX = 0.00179787732665086, RY = 0.00465126567906477 },
+							{ X = -4.7553205898665e-05, Y = 0.17636595573855, LX = 0.00576336124433049, LY = -0.00114075281093158, RX = -6.03650868050328e-05, RY = 0.00130933110654811 },
+							{ X = -0.000228648466313763, Y = 0.180293949058194, LX = -0.00181119925692256, LY = -0.00536914379491472, RX = 0.000160234586595827, RY = 0.00259269177334298 },
+							{ Linear = true, X = 0.000252055293473719, Y = 0.188072024378223, LX = -0.000160234586595827, LY = -0.00259269177334298, RX = -0.00226104001192014, RY = -0.000510114597824056 },
+							{ X = -0.00357322191026488, Y = 0.193897854478803, LX = 0.000232639030035527, LY = -0.00373982585144729, RX = -0.00140846259436903, RY = 0.000747570360848539 },
+							{ Linear = true, X = -0.00779860969337198, Y = 0.196140565561349, LX = 0.00140846259436903, LY = -0.000747570360848539, RX = -0.00276953092084002, RY = -0.00357106940740592 },
+							{ Linear = true, X = -0.016107202455892, Y = 0.185427357339131, LX = 0.00276953092084002, LY = 0.00357106940740592, RX = -0.000679351700077972, RY = 0.00210904112707327 },
+							{ Linear = true, X = -0.0181452575561259, Y = 0.191754480720351, LX = 0.000679351700077972, LY = -0.00210904112707327, RX = 0.00083499185064014, RY = 0.00126359782061613 },
+							{ Linear = true, X = -0.0156402820042055, Y = 0.195545274182199, LX = -0.00083499185064014, LY = -0.00126359782061613, RX = -0.00113194524824363, RY = 0.00147658878586262 },
+							{ Linear = true, X = -0.0190361177489364, Y = 0.199975040539787, LX = 0.00113194524824363, LY = -0.00147658878586262, RX = -0.00168799389053257, RY = 0.000530197282205713 },
+							{ Linear = true, X = -0.0241000994205341, Y = 0.201565632386404, LX = 0.00168799389053257, LY = -0.000530197282205713, RX = -0.00139324582222529, RY = -0.00183561468058676 },
+							{ Linear = true, X = -0.02827983688721, Y = 0.196058788344644, LX = 0.00139324582222529, LY = 0.00183561468058676, RX = -0.00738005722452374, RY = 0.00148506963309921 },
+							{ X = -0.0485445848907852, Y = 0.203918654305857, LX = 0.00854218122395936, LY = -0.00423999902048412, RX = -0.00298550327117121, RY = 0.000318833016967224 },
+							{ Linear = true, X = -0.0575010947042989, Y = 0.204875153356759, LX = 0.00298550327117121, LY = -0.000318833016967224, RX = -0.00278502142491969, RY = -0.00392081245696441 },
+							{ Linear = true, X = -0.0658561589790579, Y = 0.193112715985866, LX = 0.00278502142491969, LY = 0.00392081245696441, RX = -0.00525232646981557, RY = -0.00814772290554418 },
+							{ Linear = true, X = -0.0816131383885046, Y = 0.168669547269233, LX = 0.00525232646981557, LY = 0.00814772290554418, RX = -0.00371262936909568, RY = -0.00137957492857521 },
+							{ Linear = true, X = -0.0927510264957917, Y = 0.164530822483508, LX = 0.00371262936909568, LY = 0.00137957492857521, RX = -0.00308718544861001, RY = -0.00511370107046378 },
+							{ X = -0.0969423303359157, Y = 0.143111095792373, LX = -0.00114165384552467, LY = 0.00724284726893454, RX = 0.000399774737478429, RY = -0.00767161851592175 },
+							{ X = -0.0948072407466491, Y = 0.120311488088957, LX = 0.0040008519475383, LY = 0.00178958585987481, RX = -0.00125862995764707, RY = -0.00140385519379265 },
+							{ X = -0.098274726482793, Y = 0.101151731308894, LX = -0.00039466323665742, LY = 0.00227667861043994, RX = 0.0018012657459317, RY = -0.0161633437450305 },
+							{ X = -0.104795142468822, Y = 0.0639631828506574, LX = 0.00760014826476231, LY = 0.00746742116751238, RX = -0.00463063973889326, RY = -0.00217989000811942 },
+							{ X = -0.132146466728442, Y = 0.0413634424764489, LX = 0.018119366877593, LY = 0.0166868234127385, RX = -0.0110144464402056, RY = -0.0101436283054716 }
+						}
+					} }
+			}
+		},
+		Left = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		Right = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		Path9_1 = PolyPath {
+			DrawMode = "InsertAndModify",
+			CtrlWZoom = false,
+			Inputs = {
+				Displacement = Input {
+					SourceOp = "Path9_1Displacement",
+					Source = "Value",
+				},
+				PolyLine = Input {
+					Value = Polyline {
+						Points = {
+							{ Linear = true, LockY = true, X = -0.5, Y = -0.552, RX = 0, RY = -0.000333333333333334 },
+							{ Linear = true, LockY = true, X = -0.5, Y = -0.553, LX = 0, LY = 0.000333333333333334, RX = 0, RY = 0.0186666666666667 },
+							{ Linear = true, LockY = true, X = -0.5, Y = -0.497, LX = 0, LY = -0.0186666666666667 }
+						}
+					},
+				}
+			},
+		},
+		Path9_1Displacement = BezierSpline {
+			SplineColor = { Red = 255, Green = 0, Blue = 255 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[440] = { 0, RH = { 446.666666666667, 0.00584795321637457 }, Flags = { LockedY = true } },
+				[460] = { 0.0175438596491237, LH = { 453.333333333333, 0.0116959064327491 }, RH = { 469.333333333333, 0.345029239766082 }, Flags = { Linear = true, LockedY = true } },
+				[488] = { 1, LH = { 478.666666666667, 0.672514619883041 }, Flags = { Linear = true, LockedY = true } }
+			}
+		},
+		CharacterLevelStyling3_1_1 = StyledTextCLS {
+			CtrlWZoom = false,
+			Inputs = {
+				TransformRotation = Input { Value = 1, },
+				Softness = Input { Value = 1, },
+				Text = Input { Value = "300 الفاً", },
+				CharacterLevelStyling = Input {
+					Value = StyledText {
+						Array = {
+							{ 102, 0, 3, Value = 0.071 },
+							{ 102, 4, 7, Value = 0.031 }
+						},
+						Value = ""
+					},
+				}
+			},
+		}
+	}
+}

@@ -1,0 +1,770 @@
+Composition {
+	CurrentTime = 1,
+	RenderRange = { 0, 119 },
+	GlobalRange = { 0, 119 },
+	CurrentID = 516,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.2.0.0006",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	CustomData = { TEMPLATE_ID = "Fusion Generator" },
+	Tools = {
+		Polygon1 = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			CtrlWZoom = false,
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 3840, },
+				MaskHeight = Input { Value = 2160, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Polyline = Input {
+					SourceOp = "Polygon1Polyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 1531.94, 111.902 } },
+		},
+		Polygon1Polyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[47] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+					} }
+			}
+		},
+		Map_3D_World_BG_Wrap = ImagePlane3D {
+			NameSet = true,
+			Inputs = {
+				["Transform3DOp.Translate.X"] = Input { Value = -6.26857142, },
+				["Transform3DOp.Translate.Y"] = Input { Value = -0.752923783, },
+				["Transform3DOp.Translate.Z"] = Input { Value = -0.0005, },
+				["Transform3DOp.Scale.X"] = Input { Value = 8.55428571, },
+				["Transform3DOp.Scale.Y"] = Input { Value = 8.55428571, },
+				["Transform3DOp.Scale.Z"] = Input { Value = 8.55428571, },
+				["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 3, },
+				MaterialInput = Input {
+					SourceOp = "Map_World_BG",
+					Source = "Output",
+				},
+				["MtlStdInputs.UseTwoSidedLighting"] = Input { Value = 1, },
+				["MtlStdInputs.MaterialID"] = Input { Value = 7, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 1540, -150.621 } },
+		},
+		Map_World_BG = Loader {
+			NameSet = true,
+			CustomData = { MEDIA_ID = "94726738-81af-42e8-b796-d5cbf3c87bc2", MediaProps = {
+					MEDIA_FORMAT_TYPE = "PNG",
+					MEDIA_HEIGHT = 2160,
+					MEDIA_ID = "94726738-81af-42e8-b796-d5cbf3c87bc2",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_LAYER_DESC = {
+					},
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 0,
+					MEDIA_NAME = "satellite_detail.png",
+					MEDIA_NUM_FRAMES = 1,
+					MEDIA_NUM_LAYERS = 0,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "Relink/satellite_detail.png",
+					MEDIA_SRC_FRAME_RATE = 24,
+					MEDIA_START_FRAME = 0,
+					MEDIA_WIDTH = 3840
+				}, },
+			Inputs = {
+				GlobalOut = Input { Value = 119, },
+				MediaSource = Input { Value = FuID { "MediaPool" }, },
+				MediaID = Input { Value = "94726738-81af-42e8-b796-d5cbf3c87bc2", },
+				AudioTrack = Input { Value = FuID { }, },
+				Layer = Input { Value = "", },
+				ClipTimeEnd = Input { Value = 0, },
+				Loop = Input { Value = 1, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, -579.621 } },
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "Relink/satellite_detail.png",
+					Length = 1,
+					LengthSetManually = true,
+					GlobalEnd = 119,
+					TrimOut = 0,
+					Loop = 0
+				}
+			}
+		},
+		Map_3D_World_BG = ImagePlane3D {
+			NameSet = true,
+			Inputs = {
+				["Transform3DOp.Translate.X"] = Input { Value = 2.28571429, },
+				["Transform3DOp.Translate.Y"] = Input { Value = -0.752923783, },
+				["Transform3DOp.Translate.Z"] = Input { Value = -0.0005, },
+				["Transform3DOp.Scale.X"] = Input { Value = 8.55428571, },
+				["Transform3DOp.Scale.Y"] = Input { Value = 8.55428571, },
+				["Transform3DOp.Scale.Z"] = Input { Value = 8.55428571, },
+				["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 1, },
+				MaterialInput = Input {
+					SourceOp = "Map_World_BG",
+					Source = "Output",
+				},
+				["MtlStdInputs.UseTwoSidedLighting"] = Input { Value = 1, },
+				["MtlStdInputs.MaterialID"] = Input { Value = 3, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 660, -579.621 } },
+		},
+		Borders_World_Image = Loader {
+			NameSet = true,
+			CustomData = { MEDIA_ID = "7d95078e-6b4c-4572-9242-af198b56ef3e", MediaProps = {
+					MEDIA_FORMAT_TYPE = "PNG",
+					MEDIA_HEIGHT = 4320,
+					MEDIA_ID = "7d95078e-6b4c-4572-9242-af198b56ef3e",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_LAYER_DESC = {
+					},
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 0,
+					MEDIA_NAME = "borders_world_full.png",
+					MEDIA_NUM_FRAMES = 1,
+					MEDIA_NUM_LAYERS = 0,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "Relink/borders_world_full.png",
+					MEDIA_SRC_FRAME_RATE = 24,
+					MEDIA_START_FRAME = 0,
+					MEDIA_WIDTH = 7680
+				}, },
+			Inputs = {
+				GlobalOut = Input { Value = 119, },
+				MediaSource = Input { Value = FuID { "MediaPool" }, },
+				MediaID = Input { Value = "7d95078e-6b4c-4572-9242-af198b56ef3e", },
+				AudioTrack = Input { Value = FuID { }, },
+				Layer = Input { Value = "", },
+				ClipTimeEnd = Input { Value = 0, },
+				Loop = Input { Value = 1, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, -447.621 } },
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "Relink/borders_world_full.png",
+					Length = 1,
+					LengthSetManually = true,
+					GlobalEnd = 119,
+					TrimOut = 0,
+					Loop = 0
+				}
+			}
+		},
+		Borders_Width = ErodeDilate {
+			NameSet = true,
+			Inputs = {
+				XAmount = Input { Value = 0.0001, },
+				YAmount = Input { Value = 0.0001, },
+				Input = Input {
+					SourceOp = "Borders_World_Image",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, -447.621 } },
+		},
+		Borders_Color = Background {
+			NameSet = true,
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Borders_Width",
+					Source = "Output",
+				},
+				GlobalOut = Input { Value = 119, },
+				Width = Input { Value = 7680, },
+				Height = Input { Value = 4320, },
+				TopLeftRed = Input { Value = 0.37, },
+				TopLeftGreen = Input { Value = 0.35, },
+				TopLeftBlue = Input { Value = 0.35, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, -447.621 } },
+		},
+		Borders_World_Plane = ImagePlane3D {
+			NameSet = true,
+			Inputs = {
+				["Transform3DOp.Translate.X"] = Input { Value = 2.28571429, },
+				["Transform3DOp.Translate.Y"] = Input { Value = -0.752923783, },
+				["Transform3DOp.Translate.Z"] = Input { Value = -0.0004, },
+				["Transform3DOp.Scale.X"] = Input { Value = 8.55428571, },
+				["Transform3DOp.Scale.Y"] = Input { Value = 8.55428571, },
+				["Transform3DOp.Scale.Z"] = Input { Value = 8.55428571, },
+				["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 5, },
+				MaterialInput = Input {
+					SourceOp = "Borders_Color",
+					Source = "Output",
+				},
+				["MtlStdInputs.UseTwoSidedLighting"] = Input { Value = 1, },
+				["MtlStdInputs.MaterialID"] = Input { Value = 11, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 660, -447.621 } },
+		},
+		Paper_Canvas = Background {
+			NameSet = true,
+			Inputs = {
+				GlobalOut = Input { Value = 119, },
+				Width = Input { Value = 6400, },
+				Height = Input { Value = 3080, },
+				TopLeftAlpha = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, -249.621 } },
+		},
+		MediaIn2 = Loader {
+			NameSet = true,
+			CustomData = { MEDIA_ID = "ab4060f0-c2f8-4f63-b0f1-20b643f92749", MediaProps = {
+					MEDIA_FORMAT_TYPE = "WebP",
+					MEDIA_HEIGHT = 1600,
+					MEDIA_ID = "ab4060f0-c2f8-4f63-b0f1-20b643f92749",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 0,
+					MEDIA_NAME = "شفاف-أفضل.webp",
+					MEDIA_NUM_FRAMES = 1,
+					MEDIA_NUM_LAYERS = 1,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "Relink/شفاف-أفضل.webp",
+					MEDIA_SRC_FRAME_RATE = 24,
+					MEDIA_START_FRAME = 0,
+					MEDIA_WIDTH = 1067
+				}, },
+			Inputs = {
+				GlobalOut = Input { Value = 119, },
+				MediaSource = Input { Value = FuID { "MediaPool" }, },
+				MediaID = Input { Value = "ab4060f0-c2f8-4f63-b0f1-20b643f92749", },
+				AudioTrack = Input { Value = FuID { }, },
+				Layer = Input { Value = "", },
+				ClipTimeEnd = Input { Value = 0, },
+				Loop = Input { Value = 1, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, -315.621 } },
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "Relink/شفاف-أفضل.webp",
+					Length = 1,
+					LengthSetManually = true,
+					GlobalEnd = 119,
+					TrimOut = 0,
+					Loop = 0
+				}
+			}
+		},
+		Paper_Tile = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input {
+					SourceOp = "Paper_Canvas",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "MediaIn2",
+					Source = "Output",
+				},
+				Edges = Input { Value = 3, },
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, -315.621 } },
+		},
+		Paper_Plane = ImagePlane3D {
+			NameSet = true,
+			Inputs = {
+				["Transform3DOp.Translate.X"] = Input { Value = 1.6, },
+				["Transform3DOp.Translate.Y"] = Input { Value = -0.75292, },
+				["Transform3DOp.Translate.Z"] = Input { Value = 0.006, },
+				["Transform3DOp.Scale.X"] = Input { Value = 10, },
+				["Transform3DOp.Scale.Y"] = Input { Value = 10, },
+				["Transform3DOp.Scale.Z"] = Input { Value = 10, },
+				["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 2, },
+				MaterialInput = Input {
+					SourceOp = "Paper_Tile",
+					Source = "Output",
+				},
+				["MtlStdInputs.Diffuse.Opacity"] = Input { Value = 0.73, },
+				["MtlStdInputs.UseTwoSidedLighting"] = Input { Value = 1, },
+				["MtlStdInputs.MaterialID"] = Input { Value = 14, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 660, -315.621 } },
+		},
+		Map_3D_Scene = Merge3D {
+			NameSet = true,
+			Inputs = {
+				SceneInput1 = Input {
+					SourceOp = "Map_3D_World_BG_Wrap",
+					Source = "Output",
+				},
+				SceneInput2 = Input {
+					SourceOp = "Map_3D_World_BG",
+					Source = "Output",
+				},
+				SceneInput3 = Input {
+					SourceOp = "Borders_World_Plane",
+					Source = "Output",
+				},
+				SceneInput5 = Input {
+					SourceOp = "Map_3D_Camera",
+					Source = "Output",
+				},
+				SceneInput4 = Input {
+					SourceOp = "Paper_Plane",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 1100, -216.621 } },
+		},
+		Map_3D_Renderer = Renderer3D {
+			NameSet = true,
+			CustomData = { ToolVersion = 2, },
+			Inputs = {
+				GlobalOut = Input { Value = 119, },
+				Width = Input { Value = 3840, },
+				Height = Input { Value = 2160, },
+				SceneInput = Input {
+					SourceOp = "Map_3D_Scene",
+					Source = "Output",
+				},
+				OutputType = Input { Disabled = true, },
+				RendererType = Input { Value = FuID { "RendererOpenGL" }, },
+				["RendererOpenGL.AntiAliasing.Channels.RGBA.LowQuality.Enable"] = Input { Value = 0, },
+				["RendererOpenGL.AntiAliasing.Channels.RGBA.HighQuality.Enable"] = Input { Value = 0, },
+				["RendererOpenGL.AntiAliasing.Presets.Color.Supersampling.HighQuality.Rate"] = Input { Value = 8, },
+				["RendererOpenGL.AntiAliasing.Presets.Color.Multisampling.LowQuality.SampleCount"] = Input { Value = 0, },
+				["RendererOpenGL.AntiAliasing.Presets.Color.Multisampling.HighQuality.SampleCount"] = Input { Value = 0, },
+				["RendererOpenGL.AntiAliasing.Presets.Aux.Supersampling.HighQuality.Rate"] = Input { Value = 8, },
+				["RendererOpenGL.AntiAliasing.Presets.Aux.Multisampling.LowQuality.SampleCount"] = Input { Value = 0, },
+				["RendererOpenGL.AntiAliasing.Presets.Aux.Multisampling.HighQuality.SampleCount"] = Input { Value = 0, },
+				["RendererOpenGL.AccumQuality"] = Input { Value = 2, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 1100, -117.621 } },
+			SubInputsData = {
+				RendererOpenGL = {
+					Version = 1
+				}
+			}
+		},
+
+		Map_3D_Camera = Camera3D {
+			NameSet = true,
+			Inputs = {
+				["Transform3DOp.Translate.X"] = Input {
+					SourceOp = "Map_3D_CameraXOffset",
+					Source = "Value",
+				},
+				["Transform3DOp.Translate.Y"] = Input { Value = -0.29139475, },
+				["Transform3DOp.Translate.Z"] = Input {
+					SourceOp = "Map_3D_CameraZOffset",
+					Source = "Value",
+				},
+				["Transform3DOp.Rotate.Z"] = Input {
+					SourceOp = "Map_3D_CameraZRotation",
+					Source = "Value",
+				},
+				["Transform3DOp.UseTarget"] = Input { Value = 1, },
+				["Transform3DOp.Target.X"] = Input {
+					SourceOp = "Map_3D_CameraXTargetPosition",
+					Source = "Value",
+				},
+				["Transform3DOp.Target.Y"] = Input { Value = -0.29139475, },
+				PerspNearClip = Input { Value = 0.05, },
+				PerspFarClip = Input { Value = 40, },
+				PerspAdaptiveClip = Input { Value = 0, },
+				AoV = Input { Value = 19.2642683071374, },
+				["Stereo.Mode"] = Input { Value = FuID { "ToeIn" }, },
+				ApertureW = Input { Value = 0.831496062992, },
+				ApertureH = Input { Value = 0.467716535433, },
+				["SurfacePlaneInputs.ObjectID.ObjectID"] = Input { Value = 4, },
+				["MtlStdInputs.MaterialID"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 1100, -315.621 } },
+		},
+		Map_3D_CameraXOffset = BezierSpline {
+			SplineColor = { Red = 244, Green = 235, Blue = 100 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 3.27380952, RH = { 3.33333333333333, 3.27380952 } },
+				[10] = { 3.27380952, LH = { 6.66666666666667, 3.27380952 }, RH = { 16.6666666666667, 3.27380952 } },
+				[30] = { 3.4166666629075, LH = { 23.3333333333333, 3.4166666629075 }, RH = { 48.3333333333333, 3.4166666629075 } },
+				[85] = { 3.4166666629075, LH = { 66.6666666666667, 3.4166666629075 }, RH = { 93.3333333333333, 3.4166666629075 } },
+				[110] = { 3.27380952, LH = { 101.666666666667, 3.27380952 } }
+			}
+		},
+		Map_3D_CameraZOffset = BezierSpline {
+			SplineColor = { Red = 244, Green = 169, Blue = 182 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1.6803842, RH = { 11.6666666666667, 1.6803842 } },
+				[35] = { 0.960384154, LH = { 23.3333333333333, 0.960384154 }, RH = { 41.6666666666667, 0.960384154 } },
+				[55] = { 0.480192077, LH = { 48.3333333333333, 0.480192077 }, RH = { 65, 0.480192077 } },
+				[85] = { 0.480192077, LH = { 75, 0.480192077 }, RH = { 93.3333333333333, 0.480192077 } },
+				[110] = { 0.960384154, LH = { 101.666666666667, 0.960384154 } }
+			}
+		},
+		Map_3D_CameraZRotation = BezierSpline {
+			SplineColor = { Red = 128, Green = 128, Blue = 255 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 20, 0 } },
+				[60] = { 0, LH = { 40, 0 }, RH = { 66.6666666666667, 0 } },
+				[80] = { 10, LH = { 73.3333333333333, 10 }, RH = { 81.6666666666667, 10 } },
+				[85] = { 10, LH = { 83.3333333333333, 10 }, RH = { 93.3333333333333, 10 } },
+				[110] = { 0, LH = { 101.666666666667, 0 } }
+			}
+		},
+		Map_3D_CameraXTargetPosition = BezierSpline {
+			SplineColor = { Red = 244, Green = 169, Blue = 100 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 3.27380952, RH = { 3.33333333333333, 3.27380952 } },
+				[10] = { 3.27380952, LH = { 6.66666666666667, 3.27380952 }, RH = { 16.6666666666667, 3.27380952 } },
+				[30] = { 3.4166666629075, LH = { 23.3333333333333, 3.4166666629075 }, RH = { 48.3333333333333, 3.4166666629075 } },
+				[85] = { 3.4166666629075, LH = { 66.6666666666667, 3.4166666629075 }, RH = { 93.3333333333333, 3.4166666629075 } },
+				[110] = { 3.27380952, LH = { 101.666666666667, 3.27380952 } }
+			}
+		},
+
+		MediaOut1 = Saver {
+			Inputs = {
+				Input = Input { SourceOp = "Map_3D_Renderer", Source = "Output", },
+				Index = Input { Value = "0", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 1100, 179.379 } },
+		},
+
+
+
+
+
+
+
+	},
+	Frames = {
+		{
+			FrameTypeID = "ChildFrame",
+			Mode = 3,
+			LayoutPreset = 0,
+			PresetName = "Default",
+			Left = 0,
+			Top = 0,
+			Width = 1920,
+			Height = 959,
+			ZoneInfo = { ["!Right"] = {
+				}, ["!Left"] = {
+				}, AuxLeft = { Expanded = true }, Right = { Expanded = true, }, Left = { Expanded = false, }, AuxRight = { Expanded = true } },
+			ViewInfo = { Viewer1 = { Show = true, RatioX = 1, RatioY = 0.01, }, InnerLeft = {
+				}, MainSplit = { RatioX = 100, RatioY = 0.737704918032786, }, CenterSplit = { RatioX = 1, RatioY = 100, }, Viewer2 = { Show = true, RatioX = 1, RatioY = 0.01, }, Comments = { Show = false }, Time = { Show = true, RatioX = 100, }, InnerColumns = { RatioX = 100, RatioY = 2.26229508196721, }, Keyframes = { Show = false, }, LayoutStrip = { Show = true, }, Inspector = { Show = true, RatioX = 100, RatioY = 1, }, InnerRight = {
+				}, Clips = { Show = false, }, OuterColumns = { RatioX = 100, RatioY = 1, }, Effects = { Show = false, }, ActionStrip = { Show = true, RatioX = 100, }, Metadata = { Show = false, }, OuterLeft = {
+				}, ViewerSplit = { RatioX = 100, RatioY = 1, }, Nodes = { Show = true, RatioX = 1, RatioY = 100, }, OuterRight = { RatioY = 100, PixelX = 420, }, MediaPool = { Show = false, }, Spline = { Show = false, } },
+			Views = ordered() {
+				MediaPool = "MediaPoolView",
+				Effects = MultiView {
+					Active = "EffectView",
+					ViewList = ordered() {
+						EffectView = "EffectView"
+					},
+				},
+				Nodes = MultiView {
+					Active = "FlowView",
+					ViewList = ordered() {
+						FlowView = "FlowView"
+					},
+					FlowView = FlowView {
+						Flags = {
+							Navigator = true,
+							AutoHideNavigator = true,
+							AutoSnap = true,
+							RemoveRouters = true
+						},
+						NavigatorSize = { 200, 140 },
+						Direction = "Horizontal",
+						PipeStyle = "Direct",
+						RootScale = 0.150873,
+						RootOffset = { 1224.78, -7573.76 }
+					}
+				},
+				Keyframes = MultiView {
+					Active = "TimelineView",
+					ViewList = ordered() {
+						TimelineView = "TimelineView"
+					},
+					TimelineView = TimelineView {
+						TreeControlState = {
+						},
+						DisplayMode = "All Tools",
+						ShowCurrentTimeTools = false,
+						Filter = "Show All",
+						ShowSelectedTools = true,
+						ShowAnimatedToolsOnly = false,
+						ShowEditBoxes = false,
+						KeyFrameView = {
+							Position = { Left = 232, Bottom = 161 },
+							ScaleX = 4.05203883495146,
+							OffsetX = 1527.6186407767,
+							OffsetY = 13,
+							AutoScaling = "scroll",
+							AutoSnapTo = "frame",
+							AutoSnapToGuidelines = true,
+							GuidelinesGrabEnabled = true,
+							GuidelinesSnapTo = "none"
+						},
+						Spreadsheet = { LeftPos = 232, Visible = false }
+					}
+				},
+				Spline = MultiView {
+					Active = "SplineView",
+					ViewList = ordered() {
+						SplineView = "SplineEditorView"
+					},
+					SplineView = SplineEditorView {
+						LeftPos = 264,
+						ScaleX = 0.2,
+						ScaleY = 0.00335570469798658,
+						OffsetX = 1705.2,
+						OffsetY = 0,
+						AutoScaling = "scroll",
+						AutoSnapTo = "frame",
+						AutoSnapToGuidelines = true,
+						GuidelinesSnapTo = "frame",
+						ShowKeyMarkers = false,
+						IndependentHandles = false,
+						ShowNonSplineModifiers = false,
+						GuidelinesGrabEnabled = true,
+						ShowOneToolOnly = false,
+						ShowSelectedTools = false,
+						ShowAllInputs = false,
+						Filter = "Show All"
+					}
+				},
+				Inspector = MultiView {
+					Active = "Tools",
+					ViewList = ordered() {
+						Tools = "ControlView",
+						Modifiers = "ModifierView"
+					},
+				},
+				Viewer1 = MultiView {
+					Active = "LeftView",
+					ViewList = ordered() {
+						LeftView = "PreviewContainer"
+					},
+				},
+				Viewer2 = MultiView {
+					Active = "RightView",
+					ViewList = ordered() {
+						RightView = "PreviewContainer"
+					},
+				},
+				Time = "TimeView",
+				ActionStrip = "ActionStripView",
+				LayoutStrip = "LayoutStripView",
+				Clips = "ClipsView",
+				Metadata = "MetadataView"
+			},
+			Layout = {
+				{ ID = "LayoutStrip", FixedY = 36, Resolve = false, Flat = true },
+				{
+					{
+						{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+						{ ID = "Effects", RatioX = 1 },
+						Zone = "Left",
+						Rows = 2,
+						PaneID = "OuterLeft",
+						PixelX = 420
+					},
+					{
+						{
+							{
+								{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+								{ ID = "Effects", RatioX = 1 },
+								PaneID = "InnerLeft",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Left"
+							},
+							{
+								{
+									{ ID = "Viewer1", RatioY = 0.01, RatioX = 1 },
+									{ ID = "Viewer2", RatioX = 1 },
+									RatioY = 1,
+									Columns = 2,
+									PaneID = "ViewerSplit"
+								},
+								{ ID = "Time", FixedY = 83, Photo = false, Flat = true },
+								RatioX = 1,
+								Rows = 2
+							},
+							{
+								{ ID = "Inspector", RatioY = 1 },
+								{ ID = "Metadata", RatioY = 1, Fusion = false },
+								PaneID = "InnerRight",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Right"
+							},
+							RatioY = 2,
+							Columns = 3,
+							PaneID = "InnerColumns"
+						},
+						{ ID = "ActionStrip", FixedY = 50, Flat = true },
+						{
+							{ ID = "Nodes", RatioX = 1 },
+							{ ID = "Spline", Photo = false, RatioX = 1 },
+							{ ID = "Keyframes", Photo = false, RatioX = 1 },
+							RatioY = 1,
+							Columns = 3,
+							PaneID = "MainSplit"
+						},
+						{ Fusion = false, ID = "Clips", LARGE_FixedY = 160, MEDIUM_FixedY = 138, SMALL_FixedY = 110 },
+						RatioX = 1,
+						Rows = 4,
+						PaneID = "CenterSplit"
+					},
+					{
+						{ ID = "Inspector", RatioY = 1 },
+						{ ID = "Metadata", RatioY = 1, Fusion = false },
+						Zone = "Right",
+						Rows = 2,
+						PaneID = "OuterRight",
+						PixelX = 420
+					},
+					RatioY = 1,
+					Columns = 3,
+					PaneID = "OuterColumns"
+				},
+				RatioX = 1,
+				Rows = 2,
+				RatioY = 1
+			},
+			TopBar = {
+				Left = { "Left", "MediaPool", "Effects", "Clips", "Nodes", "Console" },
+				Right = { "Spline", "Keyframes", "Metadata", "Inspector", "Right" }
+			}
+		}
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Views = {
+				RightView = {
+					Viewer = {
+						Layer = ":Default",
+					},
+				},
+				LeftView = {
+					Viewer = {
+						LUTSelected = "",
+						DoD = { Show = false },
+						CheckerUnderlay = true,
+						Normalise = false,
+						ID = "GLImageViewer",
+						OverlayColor = 7,
+						Smooth = true,
+						SmoothThreshold = 1000000,
+						View360 = 0,
+						Region = { Show = true, Bottom = 0, Auto = false, Lock = false, Enable = false, Right = 1, Left = 0, Top = 1 },
+						ShowControls = true,
+						Layer = ":Default",
+						ScaleMode = 0,
+						FollowActive = false,
+						PixelGrid = false,
+						Channel = -1,
+						OverlayOpacity = 100,
+						One2One = false,
+						AlphaOverlay = false,
+						ShowLabels = true
+					},
+					MaterialViewer = { Options = { RendererType = "RendererOpenGL", LightPosition = 0, SurfaceType = 0, LightingEnabled = true }, Camera = { Rotation = { Y = -20, X = 15, Z = 0 } } },
+					["3DHistogram"] = { Proxy = 4, Log = false, Transparent = true, LoopLines = true, DrawStyles = 0 },
+					Color = { SortDescending = false, SortSamples = false, FullPrecision = false },
+					CheckerUnderlay = false,
+					BgColor = -1,
+					SubView = { Enabled = false, Navigator = false, Magnifier = false, ID = "GLHistogramViewer", MagnifierScale = 8 },
+					FullScreen = false,
+					QuadLayoutName = "4-Way",
+					Backend = "Metal",
+					QuadView = false,
+					Controls = { Hiding = 0, Autofade = false, FadeSpeed = 1, SnapPixel = false, Opacity = 100, FadeDelay = 2000, SnapPixelMode = 0, StippleHidden = true },
+					Dither = false,
+					ViewHydra = { Options = { SkyDome = true, Shadows = false, Lighting = true, PickMode = "prim", DrawMode = "shaded_smooth", Materials = true, CamLight = true, Renderer = "", Complexity = 1.2, SceneLights = false, Purposes = 6 }, CamRight = { Rotation = { Y = -90, X = 0, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CamLeft = { Rotation = { Y = 90, X = 0, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CamFront = { Rotation = { Y = 0, X = 0, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CamTop = { Rotation = { Y = 0, X = 90, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CamPersp = { Rotation = { Y = 0, X = 30, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CameraName = "Perspective" },
+					Vectorscope = { DrawStyles = 1, OneLine = false, Color = false, LoopLines = true, SubSampling = 4, ColorSpace = 0 },
+					AlwaysOnTop = true,
+					VideoOut = false,
+					Toolbar = { Style = 0, Size = 0 },
+					Mirror = { Enable = false, StereoMethod = "Auto", Device = "" },
+					View3D = { Options = { SelectionBoxStipple = 65520, ShowTextureMemory = false, SelectionBoxStippleHidden = 52416, ShowLights = true, Lighting = false, Shadows = false, ShowPointClouds = true, Grid = true, ShowFastLabel = false, ShowVertexNormals = false, ShowMatteObjects = false, DefaultLight = true, Culling = false, ShowCameras = true, Wireframe = false, ShowVertexTangents = false }, CamLeft = { Rotation = { Y = 90, X = 0, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CamPersp = { Rotation = { Y = 0, X = 30, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CamRight = { Rotation = { Y = -90, X = 0, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CamFront = { Rotation = { Y = 0, X = 0, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, SortMethod = "ZBuffer", OverscanMode = 0, CustomOverscan = 1.37, CamTop = { Rotation = { Y = 0, X = 90, Z = 0 }, Scale = 1, Position = { Y = 0, X = 0, Z = 0 } }, CameraName = "Perspective" },
+					Histogram = { DrawStyles = 0, Channels = 7, Scale = 0, Transparent = false },
+					ShowClipFrameNumbers = true,
+					Guides = { User = "", SafeImage = false, Show = false, Center = false, FrameAspect = "Default", SafeTitle = false, Resolve = true, Film = false, Snap = false },
+					Waveform = { OneLine = false, SubSampling = 4, Mode = 0, LoopLines = true, ColorSpace = 0 },
+					BufferLUT = { Enable = false, Selected = "", Plugin = "FusionViewLUT" },
+					Stereo = { Enabled = false, Swap = false, Source = 0, AnaglyphMethod = "Color", Sync = true, Stack = false, OffsetX = { QuadB = 0, Stack = 0 }, ABSource = false, DisplayMethod = "Quad Buffer", OffsetY = { QuadB = 0, Stack = 0 }, StackMethod = "Horizontal", AnaglyphColor = "Red/Cyan" },
+					OpToolbar = { Style = 0, Size = 0 }
+				},
+			},
+			Paths = {
+				Map = {
+				},
+			},
+			FrameFormat = {
+				Width = 3840,
+				Height = 2160,
+				Rate = 24,
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			PolyKeyListDlg = {
+				Window = {
+					Left = 0,
+					Top = 1110
+				}
+			},
+			Unsorted = {
+				GlobalEnd = 119
+			},
+			SpellCheck = {
+			},
+		}
+	},
+}

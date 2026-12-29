@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.bak
+.obsidian/workspace*.json
+
+.local/
+naseem-local/
+
+# Other companies' files: kept on this computer, not shared (README, "Not included")
+remotion-official/
+davinci-resolve-fusion/references/fusion-manual/
+davinci-resolve-fusion/references/resolve-api.txt
+.agents/skills/
+.claude/skills/
